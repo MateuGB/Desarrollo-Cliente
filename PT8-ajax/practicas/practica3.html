@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Imagen del día de la AEMET</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <h1>Imagen del día de la AEMET</h1>
+  <div class="enunciado">
+    <p>Pegar la API Key de la AEMET y cargar el mapa meteorológico del día.</p>
+  </div>
+
+  <h2>Resultado</h2>
+  <div id="formulario">
+    <label for="apikey">Pega tu API Key</label>
+    <textarea id="apikey"></textarea>
+    <button id="btnCargar">Cargar mapa</button>
+  </div>
+  <p id="error" class="error"></p>
+  <img id="mapa" alt="Mapa meteorológico del día" hidden>
+
+  <a class="volver" href="../index.html">&larr; Volver al índice</a>
+  <script src="../js/practica3.js"></script>
+</body>
+</html>

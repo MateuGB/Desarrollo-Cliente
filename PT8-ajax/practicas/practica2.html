@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Práctica 2</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <h1>Práctica 2</h1>
+  <div class="enunciado">
+    <p>Pedir el ID de un producto, buscarlo en <code>dummyjson.com</code> (GET), enviar sus datos a <code>httpbin.org</code> (POST) y mostrar el estado.</p>
+  </div>
+
+  <h2>Resultado</h2>
+  <label for="idProducto">ID del producto:</label>
+  <!-- Es de tipo text para poder probar también con letras -->
+  <input type="text" id="idProducto">
+  <button id="btnBuscar">Buscar</button>
+
+  <div id="resultado">
+    <h3>GET</h3>
+    <p>Id: <span id="getId"></span></p>
+    <p>Título: <span id="getTitulo"></span></p>
+    <p>Precio: <span id="getPrecio"></span></p>
+    <h3>POST</h3>
+    <p>Título devuelto: <span id="postTitulo"></span></p>
+    <h3>STATUS</h3>
+    <p id="status"></p>
+  </div>
+
+  <a class="volver" href="../index.html">&larr; Volver al índice</a>
+  <script src="../js/practica2.js"></script>
+</body>
+</html>
