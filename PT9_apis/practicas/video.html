@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Práctica 1 - Vídeo</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <h1>Nuevo vídeo</h1>
+  <div class="enunciado">
+    <p>Clic izquierdo en el vídeo: reproducir / parar. Clic derecho: muestra abajo la duración total (minutos:segundos).</p>
+  </div>
+
+  <video id="video">
+    <source src="../videos/video.mp4" type="video/mp4">
+    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+  </video>
+  <p id="duracion"></p>
+
+  <a class="volver" href="practica1.html">&larr; Volver a la práctica 1</a>
+  <a class="volver" href="../index.html">&larr; Volver al índice</a>
+  <script src="../js/video.js"></script>
+</body>
+</html>
