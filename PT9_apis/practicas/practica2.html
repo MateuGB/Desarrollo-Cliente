@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Práctica 2</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <h1>Práctica 2 (opcional)</h1>
+  <div class="enunciado">
+    <p>Utilizar la MediaDevices API para capturar vídeo y audio de la cámara y el micrófono con un botón "Iniciar captura" y otro "Detener captura". Generar un enlace para descargar el archivo.</p>
+  </div>
+
+  <h2>Resultado</h2>
+  <video id="camara" autoplay muted></video>
+  <button id="iniciar">Iniciar captura</button>
+  <button id="detener" disabled>Detener captura</button>
+  <p id="mensaje"></p>
+  <a id="descarga" hidden>Descargar el vídeo</a>
+
+  <a class="volver" href="../index.html">&larr; Volver al índice</a>
+  <script src="../js/practica2.js"></script>
+</body>
+</html>
