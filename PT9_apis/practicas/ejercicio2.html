@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 2</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <h1>Ejercicio 2</h1>
+  <div class="enunciado">
+    <p>Añade un vídeo a la página y agrega un menú desplegable para seleccionar diferentes velocidades de reproducción (0.5x, 1x, 1.5x, 2x).</p>
+  </div>
+
+  <h2>Resultado</h2>
+  <video id="video" controls>
+    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+  </video>
+
+  <label for="velocidad">Velocidad:</label>
+  <select id="velocidad">
+    <option value="0.5">0.5x</option>
+    <option value="1" selected>1x</option>
+    <option value="1.5">1.5x</option>
+    <option value="2">2x</option>
+  </select>
+
+  <a class="volver" href="../index.html">&larr; Volver al índice</a>
+  <script src="../js/ejercicio2.js"></script>
+</body>
+</html>
